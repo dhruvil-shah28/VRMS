@@ -1,0 +1,8 @@
+Vehicle Rental Invoice
+-----------------------
+Customer: dhruvil
+Vehicle: Car - 911
+Daily Rate: ₹5000
+Days: 5
+Total: ₹25000
+Thank you for choosing VRMS!

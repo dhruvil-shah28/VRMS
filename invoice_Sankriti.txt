@@ -1,0 +1,8 @@
+Vehicle Rental Invoice
+-----------------------
+Customer: Sankriti
+Vehicle: Car - Venue
+Daily Rate: ₹3000
+Days: 4
+Total: ₹12000
+Thank you for choosing VRMS!
